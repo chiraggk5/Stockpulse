@@ -8,6 +8,7 @@ export const pool = new Pool({
   max: env.pgPoolMax,
   idleTimeoutMillis: env.pgIdleTimeoutMs,
   connectionTimeoutMillis: env.pgConnectionTimeoutMs,
+  ssl: env.nodeEnv === 'production' ? { rejectUnauthorized: false } : false,
 });
 
 pool.on('error', (err) => {
