@@ -1,0 +1,16 @@
+{
+  "name": "stockpulse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Flash-sale inventory reservation engine with zero overselling, idempotency, and self-healing TTL holds (Days 1-14 v1.0)",
+  "scripts": {
+    "db:up": "docker compose up -d postgres",
+    "db:down": "docker compose down",
+    "db:migrate": "npm --prefix backend run db:migrate",
+    "db:seed": "npm --prefix backend run db:seed",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "test": "npm --prefix backend test",
+    "loadtest:autocannon": "node loadtest/autocannon-bench.mjs"
+  }
+}
