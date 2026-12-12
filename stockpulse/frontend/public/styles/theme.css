@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .safe-pb { padding-bottom: env(safe-area-inset-bottom, 0px); }
+    /* === Obsidian Blue Brand System (Light + Dark) === */
+    :root {
+      --sp-page: #f7f8fa;
+      --sp-surface: #ffffff;
+      --sp-surface-alt: #f1f3f6;
+      --sp-border: #e4e7ec;
+      --sp-accent: #1d4ed8;
+      --sp-accent-hover: #1e40af;
+      --sp-accent-soft: rgba(29, 78, 216, 0.08);
+      --sp-accent-ring: rgba(29, 78, 216, 0.22);
+      --sp-accent-text: #1d4ed8;
+    }
+    html.dark {
+      --sp-page: #06080d;
+      --sp-surface: #0b0f17;
+      --sp-surface-alt: #111824;
+      --sp-border: #1a2333;
+      --sp-accent: #2563eb;
+      --sp-accent-hover: #1d4ed8;
+      --sp-accent-soft: rgba(37, 99, 235, 0.14);
+      --sp-accent-ring: rgba(59, 130, 246, 0.30);
+      --sp-accent-text: #60a5fa;
+    }
+
+    body { background-color: var(--sp-page) !important; letter-spacing: -0.01em; }
+    html.dark .dark\:bg-slate-950 { background-color: var(--sp-page) !important; }
+    html.dark .dark\:bg-slate-900, html.dark .dark\:bg-slate-900\/95 { background-color: var(--sp-surface) !important; }
+    html.dark .dark\:bg-slate-800, html.dark .dark\:bg-slate-800\/60, html.dark .dark\:bg-slate-800\/70 { background-color: var(--sp-surface-alt) !important; }
+    html.dark .dark\:border-slate-800, html.dark .dark\:border-slate-700 { border-color: var(--sp-border) !important; }
+
+    /* Obsidian Blue accent mapping */
+    .bg-indigo-600, html.dark .dark\:bg-indigo-600, html.dark .dark\:bg-indigo-500, .bg-indigo-500 { background-color: var(--sp-accent) !important; }
+    .hover\:bg-indigo-500:hover, html.dark .dark\:hover\:bg-indigo-500:hover { background-color: var(--sp-accent-hover) !important; }
+    .text-indigo-600, .text-indigo-700, html.dark .dark\:text-indigo-400, html.dark .dark\:text-indigo-300 { color: var(--sp-accent-text) !important; }
+    .bg-indigo-50, html.dark .dark\:bg-indigo-950\/70, html.dark .dark\:bg-indigo-950\/60, html.dark .dark\:bg-indigo-950\/30 { background-color: var(--sp-accent-soft) !important; }
+    .ring-indigo-200, html.dark .dark\:ring-indigo-800 { --tw-ring-color: var(--sp-accent-ring) !important; }
+    .border-indigo-500, html.dark .dark\:border-indigo-500, html.dark .dark\:border-indigo-400 { border-color: var(--sp-accent) !important; }
+
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff !important; color: #0f172a !important; }
+    }
